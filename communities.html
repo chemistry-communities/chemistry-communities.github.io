@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Communities &mdash; Chemistry Community of Communities</title>
+<meta name="description" content="The communities of practice participating in the Chemistry Community of Communities.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <div class="wrap">
+    <p class="masthead__title"><a href="index.html">Chemistry Community&nbsp;of&nbsp;Communities</a></p>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">About</a>
+      <a href="communities.html" aria-current="page">Communities</a>
+      <a href="publications.html">Publications</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+
+    <h1>Participating communities</h1>
+
+    <div class="prose">
+      <p class="lede">Each of these is a self-organized community of practice supporting
+      chemistry teaching, learning, or research. Most welcome new members directly.</p>
+      <p>Use the filters to narrow the list by subject area, or follow a community&rsquo;s
+      link to find out how to take part.</p>
+    </div>
+
+    <!-- ===== Filters. To add a subject area, add a button here with a data-area
+         value that matches the data-areas attribute used on the entries below. ===== -->
+    <div class="filters">
+      <p class="filters__label" id="filter-label">Filter by subject area</p>
+      <div class="filters__buttons" role="group" aria-labelledby="filter-label">
+        <button class="filter" type="button" data-area="all" aria-pressed="true">All</button>
+        <button class="filter" type="button" data-area="analytical" aria-pressed="false">Analytical</button>
+        <button class="filter" type="button" data-area="biochemistry" aria-pressed="false">Biochemistry</button>
+        <button class="filter" type="button" data-area="computational" aria-pressed="false">Computational</button>
+        <button class="filter" type="button" data-area="general" aria-pressed="false">General &amp; introductory</button>
+        <button class="filter" type="button" data-area="green" aria-pressed="false">Green</button>
+        <button class="filter" type="button" data-area="inorganic" aria-pressed="false">Inorganic</button>
+        <button class="filter" type="button" data-area="macromolecular" aria-pressed="false">Macromolecular</button>
+        <button class="filter" type="button" data-area="nanomaterials" aria-pressed="false">Nanomaterials</button>
+        <button class="filter" type="button" data-area="organic" aria-pressed="false">Organic</button>
+        <button class="filter" type="button" data-area="physical" aria-pressed="false">Physical</button>
+        <button class="filter" type="button" data-area="visualization" aria-pressed="false">Visualization</button>
+      </div>
+    </div>
+
+    <p class="count" id="count" role="status"></p>
+
+    <!-- ==================================================================
+         THE COMMUNITY LIST
+         To add a community, copy one <li> block and edit it. The
+         data-areas attribute drives the filters: use the same words as the
+         data-area values on the buttons above, separated by spaces.
+         ================================================================== -->
+    <ul class="communities" id="list">
+
+      <li class="community" data-areas="analytical">
+        <p class="community__name"><a href="https://asdlib.org">ASDL</a></p>
+        <p class="community__full">Analytical Sciences Digital Library</p>
+        <p class="community__desc">A collection of teaching materials for modern analytical
+        chemistry, contributed and reviewed by the analytical community.</p>
+        <p class="tags"><span class="tag">Analytical</span></p>
+      </li>
+
+      <li class="community" data-areas="biochemistry">
+        <p class="community__name"><a href="https://basilbiochem.org">BASIL</a></p>
+        <p class="community__full">Biochemistry Authentic Inquiry Laboratory</p>
+        <p class="community__desc">A course-based undergraduate research curriculum in which
+        students assign protein function using computational and wet-lab methods, developed
+        by faculty across ten campuses.</p>
+        <p class="tags"><span class="tag">Biochemistry</span></p>
+      </li>
+
+      <li class="community" data-areas="biochemistry general green computational">
+        <p class="community__name"><a href="https://bioquest.org">BioQUEST</a></p>
+        <p class="community__full">BioQUEST Curriculum Consortium</p>
+        <p class="community__desc">A non-profit consortium supporting STEM education reform
+        and faculty development across the life and chemical sciences.</p>
+        <p class="tags"><span class="tag">Biochemistry</span><span class="tag">General &amp; introductory</span><span class="tag">Green</span><span class="tag">Computational</span></p>
+      </li>
+
+      <li class="community" data-areas="biochemistry">
+        <p class="community__name"><a href="mailto:info@icabl.org">CABL</a></p>
+        <p class="community__full">Community for the Assessment of Biochemistry Learning</p>
+        <p class="community__desc">Develops equitable assessment practices in biochemistry
+        education, working closely with Minority-Serving Institutions.</p>
+        <p class="tags"><span class="tag">Biochemistry</span></p>
+      </li>
+
+      <li class="community" data-areas="green">
+        <p class="community__name"><a href="https://gctlc.org">GCTLC</a></p>
+        <p class="community__full">Green Chemistry Teaching and Learning Community</p>
+        <p class="community__desc">An online community and resource hub for integrating green
+        and sustainable chemistry into education.</p>
+        <p class="tags"><span class="tag">Green</span></p>
+      </li>
+
+      <li class="community" data-areas="general">
+        <p class="community__name"><a href="https://qubeshub.org/community/groups/iclc">ICLC</a></p>
+        <p class="community__full">Introductory Chemistry Learning Community</p>
+        <p class="community__desc">Educators developing and sharing tools for teaching at the
+        introductory level.</p>
+        <p class="tags"><span class="tag">General &amp; introductory</span></p>
+      </li>
+
+      <li class="community" data-areas="inorganic general">
+        <p class="community__name"><a href="https://discord.gg/Qr3G5PX">IONiC</a></p>
+        <p class="community__full">Interactive Online Network of Inorganic Chemists</p>
+        <p class="community__desc">Open-access inorganic chemistry teaching materials and an
+        active community of instructors.</p>
+        <p class="tags"><span class="tag">Inorganic</span><span class="tag">General &amp; introductory</span></p>
+      </li>
+
+      <li class="community" data-areas="physical">
+        <p class="community__name"><a href="https://labsip.org">LABSIP</a></p>
+        <p class="community__full">Lowering Activation Barriers to Success in Physical Chemistry</p>
+        <p class="community__desc">Instructors working to modernize physical chemistry
+        instruction and lower barriers to student success.</p>
+        <p class="tags"><span class="tag">Physical</span></p>
+      </li>
+
+      <li class="community" data-areas="macromolecular">
+        <p class="community__name"><a href="https://macro-poly-pmse.org">MACRO</a></p>
+        <p class="community__full">Macromolecular Alliance for Community Resources and Outreach</p>
+        <p class="community__desc">Curriculum and outreach resources on polymeric and
+        macromolecular materials.</p>
+        <p class="tags"><span class="tag">Macromolecular</span></p>
+      </li>
+
+      <li class="community" data-areas="computational">
+        <p class="community__name"><a href="https://mercuryconsortium.org">MERCURY</a></p>
+        <p class="community__full">Molecular Education and Research Consortium in Undergraduate Computational Chemistry</p>
+        <p class="community__desc">A consortium of computational chemistry faculty at primarily
+        undergraduate institutions, sharing computing resources and an annual conference since
+        2001.</p>
+        <p class="tags"><span class="tag">Computational</span></p>
+      </li>
+
+      <li class="community" data-areas="analytical">
+        <p class="community__name"><a href="https://sites.google.com/view/micro-engaged-lab-learning/home">MICRO</a></p>
+        <p class="community__full">MICRO CURE</p>
+        <p class="community__desc">Inquiry-based laboratory experiments for analytical
+        chemistry courses.</p>
+        <p class="tags"><span class="tag">Analytical</span></p>
+      </li>
+
+      <li class="community" data-areas="computational visualization">
+        <p class="community__name"><a href="https://molecvue.org">MoleCVUE</a></p>
+        <p class="community__full">Molecular Computation and Visualization in Undergraduate Education</p>
+        <p class="community__desc">Faculty at primarily undergraduate institutions sharing
+        computational and visualization tools for the classroom.</p>
+        <p class="tags"><span class="tag">Computational</span><span class="tag">Visualization</span></p>
+      </li>
+
+      <li class="community" data-areas="computational visualization">
+        <p class="community__name"><a href="https://molssi.org">MolSSI</a></p>
+        <p class="community__full">Molecular Sciences Software Institute</p>
+        <p class="community__desc">Software infrastructure, training, and community support
+        for the molecular sciences.</p>
+        <p class="tags"><span class="tag">Computational</span><span class="tag">Visualization</span></p>
+      </li>
+
+      <li class="community" data-areas="computational">
+        <p class="community__name"><a href="https://mu3c.chem.sites.carleton.edu">MU3C</a></p>
+        <p class="community__full">Midwest Undergraduate Computational Chemistry Consortium</p>
+        <p class="community__desc">Undergraduate computational research supported by shared
+        high-performance computing and twice-yearly conferences.</p>
+        <p class="tags"><span class="tag">Computational</span></p>
+      </li>
+
+      <li class="community" data-areas="organic">
+        <p class="community__name"><a href="https://organicers.org">OrganicERs</a></p>
+        <p class="community__desc">A community for evidence-based teaching and assessment in
+        organic chemistry.</p>
+        <p class="tags"><span class="tag">Organic</span></p>
+      </li>
+
+      <li class="community" data-areas="physical">
+        <p class="community__name"><a href="https://pogilpcl.org">POGIL-PCL</a></p>
+        <p class="community__full">POGIL for the Physical Chemistry Laboratory</p>
+        <p class="community__desc">Instructors developing and testing guided-inquiry
+        experiments for the physical chemistry laboratory.</p>
+        <p class="tags"><span class="tag">Physical</span></p>
+      </li>
+
+      <li class="community" data-areas="nanomaterials">
+        <p class="community__name"><a href="https://nanocooperative.org">PUNC</a></p>
+        <p class="community__full">Primarily Undergraduate Nanomaterial Cooperative</p>
+        <p class="community__desc">Supports nanomaterials research faculty at primarily
+        undergraduate institutions.</p>
+        <p class="tags"><span class="tag">Nanomaterials</span></p>
+      </li>
+
+      <li class="community" data-areas="visualization">
+        <p class="community__name"><a href="https://vischem.chemedx.org">VisChem</a></p>
+        <p class="community__desc">Helps teachers connect the observable, symbolic, and
+        molecular levels of chemistry through visualization.</p>
+        <p class="tags"><span class="tag">Visualization</span></p>
+      </li>
+
+    </ul>
+
+    <h2>Related resources</h2>
+    <p class="prose">Not a community, but maintained alongside them:
+    <a href="https://chemistry.coe.edu/piper/">PIPER</a>, the PChem-Inspired Pedagogical
+    Electronic Resource, which indexes physical chemistry communities and materials.</p>
+
+    <section class="cta">
+      <h2>Adding your community</h2>
+      <p>Any self-organized group supporting chemistry teaching or learning is welcome.
+      Write to <a href="mailto:chemistrycommunities@gmail.com">chemistrycommunities@gmail.com</a>
+      and tell us a little about your community and who its point of contact would be.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>Chemistry Community of Communities</p>
+    <p><a href="mailto:chemistrycommunities@gmail.com">chemistrycommunities@gmail.com</a></p>
+  </div>
+</footer>
+
+<script>
+/* Subject-area filtering. Works on the data-areas attribute of each entry;
+   no library required. If JavaScript is unavailable every community is shown,
+   which is the sensible fallback. */
+(function () {
+  var buttons = Array.prototype.slice.call(document.querySelectorAll('.filter'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.community'));
+  var count = document.getElementById('count');
+
+  function apply(area) {
+    var shown = 0;
+    items.forEach(function (item) {
+      var areas = (item.getAttribute('data-areas') || '').split(/\s+/);
+      var match = (area === 'all') || areas.indexOf(area) !== -1;
+      item.hidden = !match;
+      if (match) { shown++; }
+    });
+    buttons.forEach(function (b) {
+      b.setAttribute('aria-pressed', String(b.getAttribute('data-area') === area));
+    });
+    count.textContent = shown === items.length
+      ? shown + ' communities'
+      : shown + ' of ' + items.length + ' communities';
+  }
+
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () { apply(b.getAttribute('data-area')); });
+  });
+
+  apply('all');
+}());
+</script>
+
+</body>
+</html>
